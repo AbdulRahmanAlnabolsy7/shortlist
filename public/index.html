@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A portfolio demo for comparing fictional headphones and inspecting the review evidence behind each takeaway.">
+  <title>Shortlist — Smart Shopping Assistant</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="width top-inner">
+    <a class="wordmark" href="/" aria-label="Shortlist home"><span aria-hidden="true">✦</span> Shortlist</a>
+    <span class="demo">FICTIONAL DATA DEMO</span>
+  </div>
+</header>
+<main class="width">
+  <section class="intro">
+    <span class="eyebrow">THE SMART SHOPPING ASSISTANT</span>
+    <h1>Compare the specs.<br><em>Read the evidence.</em></h1>
+    <p>Shortlist headphones, see what the sample reviews agree on, and open the exact quote behind each takeaway.</p>
+  </section>
+  <section aria-labelledby="catalog-title">
+    <div class="section-head"><div><span class="eyebrow">01 / SHORTLIST</span><h2 id="catalog-title">Pick your contenders</h2></div><p>Choose 2 or 3 products</p></div>
+    <form id="picker">
+      <fieldset><legend class="sr-only">Headphones to compare</legend><div id="catalog" class="catalog"></div></fieldset>
+      <div class="actions"><p id="selected" role="status"></p><button id="compare" disabled type="submit">Compare picks <span aria-hidden="true">→</span></button></div>
+    </form>
+  </section>
+  <p id="status" role="status" class="errors"></p>
+  <section id="results" hidden aria-labelledby="results-title">
+    <div class="section-head"><div><span class="eyebrow">02 / COMPARE</span><h2 id="results-title" tabindex="-1">Specs and review takeaways</h2></div></div>
+    <div id="specs" class="specs" tabindex="0" role="region" aria-label="Specification comparison"></div>
+    <p id="method" class="method"></p>
+    <div id="reports" class="reports"></div>
+  </section>
+</main>
+<dialog id="citation" aria-labelledby="citation-title">
+  <form method="dialog"><button class="dismiss" aria-label="Close citation">×</button></form>
+  <span class="eyebrow">SYNTHETIC REVIEW</span>
+  <h2 id="citation-title"></h2>
+  <blockquote id="citation-text"></blockquote>
+  <p id="citation-source"></p>
+</dialog>
+<footer class="width"><strong>Shortlist</strong><span>A portfolio demo · No store links, tracking, or paid placements.</span></footer>
+</body>
+</html>
